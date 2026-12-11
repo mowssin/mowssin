@@ -2,7 +2,7 @@
   <img src="./file_0000000073ac820eb428740bde38145f.png" width="100%" alt="Moussi em letras creme, entre uma cama com um ratinho de pelúcia e uma mesa de computador, em um quarto laranja.">
 </p>
 
-# Oi, eu sou o Diogo 🍊
+# 👋 Olá
 
 **Desenvolvedor full stack · Jogos, aplicações web e ferramentas para comunidades**
 
